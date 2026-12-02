@@ -19,9 +19,3 @@ project-folder/
     ├── service-oil-mill.webp
     ├── turmeric-powder.webp
     └── wheat-powder.webp
-
-NEW IN v11:
-- Automatic browser draft persistence (localStorage) for selected packs, quantities, Pickup/Delivery choice, Name, and Area/Note
-- "Load Last Order" one-click repeat-order button saved whenever a customer clicks Send on WhatsApp or Copy Order Text
-- Date-stamped WhatsApp order summary for easy lookup in WhatsApp chat history
-- 100% static HTML, CSS, and vanilla JS with zero external dependencies
